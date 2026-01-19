@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+/home/priom54/eclipse-workspace/project2/.metadata/.plugins/org.eclipse.wst.jsdt.core/indexes
+3280373799.index
+2876673228.index
+1369279880.index
+2258162195.index
+2783548826.index
+1572536944.index
